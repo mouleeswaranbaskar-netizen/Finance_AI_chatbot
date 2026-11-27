@@ -56,7 +56,7 @@ if prompt:
             for attempt in range(3):
                 try:
                     response = client.models.generate_content(
-                        model="gemini-3.8-flash",
+                        model="gemini-3.5-flash",
                         contents=(
                             "You are a helpful personal finance assistant. "
                             "Give clear, beginner-friendly financial guidance. "
